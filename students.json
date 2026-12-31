@@ -1,0 +1,145 @@
+[
+    {
+        "student_id": "101",
+        "name": "abhi",
+        "subjects": {
+            "python": 4.0,
+            "c": 3.0,
+            "front end": 3.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 10.0,
+        "average_hours": 3.3333333333333335,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "201",
+        "name": "abhi",
+        "subjects": {
+            "python": 3.0,
+            "c": 4.0,
+            "frontend": 4.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 11.0,
+        "average_hours": 3.6666666666666665,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "202",
+        "name": "vishal",
+        "subjects": {
+            "python": 4.0,
+            "c": 3.0,
+            "front end": 3.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 10.0,
+        "average_hours": 3.3333333333333335,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "203",
+        "name": "kiran",
+        "subjects": {
+            "python": 4.0,
+            "c": 3.0,
+            "front end": 3.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 10.0,
+        "average_hours": 3.3333333333333335,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "204",
+        "name": "vyshu",
+        "subjects": {
+            "python": 4.0,
+            "c": 3.0,
+            "front end": 3.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 10.0,
+        "average_hours": 3.3333333333333335,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "205",
+        "name": "hemanth",
+        "subjects": {
+            "python": 3.0,
+            "c": 4.0,
+            "frontend": 3.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 10.0,
+        "average_hours": 3.3333333333333335,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "301",
+        "name": "abhi",
+        "subjects": {
+            "python": 3.0,
+            "c": 4.0,
+            "linux": 2.0
+        },
+        "study_date": "31-12-2026",
+        "total_hours": 9.0,
+        "average_hours": 3.0,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "302",
+        "name": "vishal",
+        "subjects": {
+            "python": 4.0,
+            "c": 3.0,
+            "linux": 3.0
+        },
+        "study_date": "31-12-2026",
+        "total_hours": 10.0,
+        "average_hours": 3.3333333333333335,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "303",
+        "name": "kiran",
+        "subjects": {
+            "python": 3.0,
+            "c": 3.0,
+            "linux": 3.0
+        },
+        "study_date": "31-12-2026",
+        "total_hours": 9.0,
+        "average_hours": 3.0,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "304",
+        "name": "pavan",
+        "subjects": {
+            "python": 3.0,
+            "c": 2.0,
+            "linux": 3.0
+        },
+        "study_date": "31-12-2026",
+        "total_hours": 8.0,
+        "average_hours": 2.6666666666666665,
+        "status": "Moderate Study Schedule"
+    },
+    {
+        "student_id": "305",
+        "name": "dheeraj",
+        "subjects": {
+            "python": 3.0,
+            "c": 4.0,
+            "linux": 3.0
+        },
+        "study_date": "31-12-2026",
+        "total_hours": 10.0,
+        "average_hours": 3.3333333333333335,
+        "status": "Good Study Schedule"
+    }
+]
